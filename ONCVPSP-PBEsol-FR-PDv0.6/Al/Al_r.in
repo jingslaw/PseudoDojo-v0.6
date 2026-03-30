@@ -1,0 +1,27 @@
+# atsym z nc nv iexc psfile
+Al 13.0 3 2 -116133 both 
+# n l f
+1 0 2.0
+2 0 2.0
+2 1 6.0
+3 0 2.0
+3 1 1.0
+# lmax
+2
+# l rc ep ncon nbas qcut
+0 1.75 0.0 4 9 5.0
+1 1.75 0.0 4 9 6.4
+2 1.7 0.05 4 9 5.4
+# lloc lpopt rc5 dvloc0
+4 5 1.4 0.0 
+# l nproj debl
+0 2 1.2
+1 2 2.4
+2 2 1.0
+# icmod fcfact rcfact
+3 2.2 1.3877 
+# epsh1 epsh2 depsh
+-12.0 12.0 0.02 
+# rlmax drl
+6.0 0.01 
+0

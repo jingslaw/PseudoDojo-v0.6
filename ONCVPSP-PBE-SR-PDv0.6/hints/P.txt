@@ -1,0 +1,94 @@
+{
+    "energy_unit": "eV",
+    "element": "P",
+    "configuration": "FCC",
+    "pseudos": "ONCVPSP-PBE-SR-PDv2.0:standard",
+    "ecut-10": {
+        "task_state": "successful",
+        "energy": -187.0605229679412
+    },
+    "ecut-11": {
+        "task_state": "successful",
+        "energy": -187.12515209112183
+    },
+    "ecut-12": {
+        "task_state": "successful",
+        "energy": -187.1606176299766
+    },
+    "ecut-13": {
+        "task_state": "successful",
+        "energy": -187.17975305598796
+    },
+    "ecut-14": {
+        "task_state": "successful",
+        "energy": -187.19091426290015
+    },
+    "ecut-15": {
+        "task_state": "successful",
+        "energy": -187.19663480472423
+    },
+    "ecut-16": {
+        "task_state": "successful",
+        "energy": -187.19951542761183
+    },
+    "ecut-17": {
+        "task_state": "successful",
+        "energy": -187.20070426716174
+    },
+    "ecut-18": {
+        "task_state": "successful",
+        "energy": -187.20134436503815
+    },
+    "ecut-19": {
+        "task_state": "successful",
+        "energy": -187.20183359805318
+    },
+    "ecut-20": {
+        "task_state": "successful",
+        "energy": -187.20204908306502
+    },
+    "ecut-25": {
+        "task_state": "successful",
+        "energy": -187.20229550503456
+    },
+    "ecut-30": {
+        "task_state": "successful",
+        "energy": -187.20235787519005
+    },
+    "ecut-35": {
+        "task_state": "successful",
+        "energy": -187.20244940504946
+    },
+    "ecut-40": {
+        "task_state": "successful",
+        "energy": -187.2024792808092
+    },
+    "ecut-45": {
+        "task_state": "successful",
+        "energy": -187.20253853334012
+    },
+    "ecut-50": {
+        "task_state": "successful",
+        "energy": -187.20262507769286
+    },
+    "ecut-60": {
+        "task_state": "successful",
+        "energy": -187.20268380295298
+    },
+    "ecut-70": {
+        "task_state": "successful",
+        "energy": -187.20278425214013
+    },
+    "ecut-80": {
+        "task_state": "successful",
+        "energy": -187.2028811154368
+    },
+    "ecut-90": {
+        "task_state": "successful",
+        "energy": -187.20290876158916
+    },
+    "ecut-100": {
+        "task_state": "successful",
+        "energy": -187.20300896718248
+    }
+}

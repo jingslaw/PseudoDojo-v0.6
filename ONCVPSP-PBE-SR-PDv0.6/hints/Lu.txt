@@ -1,0 +1,82 @@
+{
+    "energy_unit": "eV",
+    "element": "Lu",
+    "configuration": "FCC",
+    "pseudos": "ONCVPSP-PBE-SR-PDv2.0:standard",
+    "ecut-35": {
+        "task_state": "successful",
+        "energy": -6711.631546130931
+    },
+    "ecut-40": {
+        "task_state": "successful",
+        "energy": -6715.703802961954
+    },
+    "ecut-45": {
+        "task_state": "successful",
+        "energy": -6716.105747433106
+    },
+    "ecut-50": {
+        "task_state": "successful",
+        "energy": -6716.118596339401
+    },
+    "ecut-55": {
+        "task_state": "successful",
+        "energy": -6716.119040667002
+    },
+    "ecut-60": {
+        "task_state": "successful",
+        "energy": -6716.119179232522
+    },
+    "ecut-65": {
+        "task_state": "successful",
+        "energy": -6716.119367635207
+    },
+    "ecut-70": {
+        "task_state": "successful",
+        "energy": -6716.1195645105645
+    },
+    "ecut-75": {
+        "task_state": "successful",
+        "energy": -6716.119701836273
+    },
+    "ecut-80": {
+        "task_state": "successful",
+        "energy": -6716.119905997077
+    },
+    "ecut-85": {
+        "task_state": "successful",
+        "energy": -6716.120072585476
+    },
+    "ecut-90": {
+        "task_state": "successful",
+        "energy": -6716.120118253491
+    },
+    "ecut-95": {
+        "task_state": "successful",
+        "energy": -6716.1201388545405
+    },
+    "ecut-100": {
+        "task_state": "successful",
+        "energy": -6716.120219647536
+    },
+    "ecut-110": {
+        "task_state": "successful",
+        "energy": -6716.120383523413
+    },
+    "ecut-120": {
+        "task_state": "successful",
+        "energy": -6716.120403984421
+    },
+    "ecut-130": {
+        "task_state": "successful",
+        "energy": -6716.12047583716
+    },
+    "ecut-140": {
+        "task_state": "successful",
+        "energy": -6716.120406622145
+    },
+    "ecut-150": {
+        "task_state": "successful",
+        "energy": -6716.120420002501
+    }
+}
